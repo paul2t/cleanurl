@@ -320,7 +320,7 @@
         name: 'X / Twitter',
         hosts: ['twitter.com', 'x.com'],
         dnrDomains: ['twitter.com', 'x.com'],
-        params: ['s', 't', 'cxt', 'ref_src', 'ref_url', 'twclid', 'src',
+        params: ['s', 'a', 'cxt', 'ref_src', 'ref_url', 'twclid', 'src',
                  'cn', 'refsrc'],
       },
       {
